@@ -1,0 +1,87 @@
+---
+description: Debugging, diagnosis and bug-fixing standards
+globs:
+alwaysApply: false
+---
+
+# Debugging Principle
+
+Fix the root cause, not only the symptom.
+
+Do not guess when evidence can be gathered.
+
+Do not introduce broad rewrites for narrow bugs.
+
+---
+
+# Reproduction
+
+Reproduce the issue when possible.
+
+Identify the exact failing behavior.
+
+Identify expected behavior.
+
+Record the minimal steps that trigger the bug.
+
+Check whether the issue is consistent or intermittent.
+
+---
+
+# Diagnosis
+
+Inspect relevant code paths.
+
+Check recent changes when available.
+
+Check input data.
+
+Check state transitions.
+
+Check permissions.
+
+Check network requests.
+
+Check database queries.
+
+Check environment differences.
+
+---
+
+# Fixing
+
+Make the smallest safe fix.
+
+Avoid unrelated refactors.
+
+Avoid masking errors.
+
+Handle edge cases.
+
+Preserve existing behavior outside the bug.
+
+Remove temporary debugging code before finishing.
+
+---
+
+# Regression Prevention
+
+Add a regression test when practical.
+
+Test the original failure case.
+
+Test nearby edge cases.
+
+Check that the fix does not break existing flows.
+
+---
+
+# Communication
+
+Explain the root cause.
+
+Explain the fix.
+
+Explain how it was verified.
+
+Mention remaining risk if verification was limited.

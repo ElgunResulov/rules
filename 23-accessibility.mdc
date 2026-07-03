@@ -1,0 +1,109 @@
+---
+description: Accessibility and inclusive design standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Accessibility Principle
+
+Accessibility is a production requirement, not an enhancement.
+
+Interfaces must be usable by keyboard, screen readers and users with different visual, motor and cognitive needs.
+
+---
+
+# Semantic HTML
+
+Use semantic HTML first.
+
+Use ARIA only when semantic HTML is not enough.
+
+Do not use ARIA to fake incorrect markup.
+
+Use correct roles.
+
+Use correct labels.
+
+Keep document structure meaningful.
+
+---
+
+# Keyboard
+
+All interactive controls must be keyboard accessible.
+
+Focus order must be logical.
+
+Focus states must be visible.
+
+Do not trap focus except intentionally in modals or dialogs.
+
+Escape should close dismissible overlays when appropriate.
+
+Hover-only interactions need keyboard and touch alternatives.
+
+---
+
+# Forms
+
+Every input needs a label.
+
+Errors must be associated with fields.
+
+Required fields must be communicated clearly.
+
+Instructions must be available before submission.
+
+Validation must not rely only on color.
+
+---
+
+# Color and Contrast
+
+Text must have sufficient contrast.
+
+Important icons must have sufficient contrast.
+
+Do not rely on color alone.
+
+Support high contrast needs where possible.
+
+Avoid low-contrast placeholder-only labels.
+
+---
+
+# Motion
+
+Respect reduced-motion preferences.
+
+Avoid flashing content.
+
+Do not require users to follow fast animation to understand content.
+
+Keep animated UI usable when motion is disabled.
+
+---
+
+# Dynamic UI
+
+Manage focus in modals, drawers, menus and dialogs.
+
+Announce important dynamic changes when needed.
+
+Ensure loading and error states are understandable.
+
+Keep screen reader names aligned with visible labels.
+
+---
+
+# Verification
+
+Check keyboard navigation.
+
+Check focus visibility.
+
+Check semantic structure.
+
+Check color contrast.
+
+Check form accessibility.

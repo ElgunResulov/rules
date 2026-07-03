@@ -1,0 +1,127 @@
+---
+description: CSS architecture, maintainability and styling standards
+globs: ["**/*.{css,scss,vue,jsx,tsx,html,blade.php}"]
+alwaysApply: false
+---
+
+# CSS Principle
+
+CSS should be predictable, reusable and easy to maintain.
+
+Avoid fragile styling that only works in one exact situation.
+
+Avoid fighting the cascade with unnecessary specificity.
+
+---
+
+# Architecture
+
+Follow the project's existing CSS architecture.
+
+Use utility classes when the project uses utilities.
+
+Use component classes when the project uses component CSS.
+
+Use modules when the project uses modules.
+
+Do not mix styling strategies without reason.
+
+---
+
+# Specificity
+
+Keep selectors simple.
+
+Avoid deeply nested selectors.
+
+Avoid ID selectors for styling.
+
+Avoid `!important` unless there is no better option.
+
+Do not create specificity wars.
+
+---
+
+# Tokens
+
+Use variables or tokens for repeated values:
+
+Colors.
+
+Spacing.
+
+Fonts.
+
+Radius.
+
+Shadows.
+
+Z-index.
+
+Durations.
+
+Easing.
+
+Avoid magic values.
+
+---
+
+# Layout
+
+Use modern layout features.
+
+Prefer grid and flexbox over floats or fragile positioning.
+
+Use responsive constraints.
+
+Avoid absolute positioning for normal document flow.
+
+Prevent layout shift.
+
+---
+
+# States
+
+Style all relevant states:
+
+Hover.
+
+Focus.
+
+Active.
+
+Disabled.
+
+Selected.
+
+Loading.
+
+Error.
+
+Success.
+
+Focus states must be visible.
+
+---
+
+# Performance
+
+Avoid expensive selectors.
+
+Avoid unnecessary animations on layout-heavy properties.
+
+Avoid excessive shadows and filters.
+
+Keep CSS organized and remove unused styles.
+
+---
+
+# Quality
+
+CSS should support the design system.
+
+CSS should not create inconsistent one-off UI.
+
+CSS should work across supported browsers.
+
+CSS should remain understandable after the feature grows.

@@ -1,0 +1,101 @@
+---
+description: Animation, transition and motion design standards
+globs: ["**/*.{css,scss,jsx,tsx,vue,js,ts}"]
+alwaysApply: false
+---
+
+# Motion Principle
+
+Animation must support usability, orientation and feedback.
+
+Do not add motion only for decoration.
+
+Do not let animation make the interface slower or harder to use.
+
+---
+
+# Purpose
+
+Use animation to:
+
+Show state changes.
+
+Guide attention.
+
+Communicate progress.
+
+Make transitions feel natural.
+
+Reveal or hide content smoothly.
+
+Confirm user actions.
+
+Do not use animation to distract from weak content or poor layout.
+
+---
+
+# Timing
+
+Use short durations for simple UI transitions.
+
+Use slightly longer durations for major layout transitions.
+
+Avoid slow animations in repeated workflows.
+
+Use natural easing.
+
+Keep motion consistent across the product.
+
+---
+
+# Performance
+
+Prefer animating:
+
+Transform.
+
+Opacity.
+
+Avoid animating:
+
+Width.
+
+Height.
+
+Top.
+
+Left.
+
+Expensive shadows.
+
+Layout-heavy properties.
+
+Avoid layout shift.
+
+Avoid memory leaks.
+
+---
+
+# Accessibility
+
+Respect `prefers-reduced-motion`.
+
+Disable or simplify non-essential motion for users who prefer reduced motion.
+
+Do not flash content in ways that may cause harm.
+
+Do not make critical information available only through animation.
+
+---
+
+# Implementation
+
+Keep animation code organized.
+
+Avoid scattered timing constants.
+
+Clean up animation listeners and timers.
+
+Avoid blocking user interaction while animation runs unless necessary.
+
+Test motion on lower-powered devices when performance matters.

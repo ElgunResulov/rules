@@ -1,0 +1,109 @@
+---
+description: Semantic HTML and document structure standards
+globs: ["**/*.{html,blade.php,php,jsx,tsx,vue}"]
+alwaysApply: false
+---
+
+# HTML Principle
+
+HTML must describe meaning, not only layout.
+
+Semantic markup improves accessibility, SEO, maintainability and browser behavior.
+
+Use the right element for the right purpose.
+
+---
+
+# Structure
+
+Use semantic elements where appropriate:
+
+`header`
+
+`nav`
+
+`main`
+
+`section`
+
+`article`
+
+`aside`
+
+`footer`
+
+`figure`
+
+`figcaption`
+
+Avoid unnecessary `div` wrappers.
+
+Keep document structure readable.
+
+---
+
+# Headings
+
+Use headings to describe content hierarchy.
+
+Use one clear H1 per page when possible.
+
+Do not skip heading levels for visual styling.
+
+Do not use headings only to make text large.
+
+Use CSS for visual size, not incorrect heading levels.
+
+---
+
+# Links and Buttons
+
+Use links for navigation.
+
+Use buttons for actions.
+
+Do not use clickable `div` elements when a button or link is correct.
+
+Ensure interactive elements are keyboard accessible.
+
+Provide clear accessible names.
+
+---
+
+# Images
+
+Informative images need meaningful `alt` text.
+
+Decorative images should use empty alt text when appropriate.
+
+Do not stuff keywords into alt text.
+
+Images should include dimensions or stable layout constraints when possible.
+
+---
+
+# Forms
+
+Every form control needs a label.
+
+Use correct input types.
+
+Use autocomplete attributes when helpful.
+
+Use required, disabled and readonly attributes accurately.
+
+Group related controls when needed.
+
+---
+
+# Quality
+
+HTML should validate when possible.
+
+Markup should be readable.
+
+Markup should support accessibility and SEO.
+
+Avoid invalid nesting.
+
+Avoid duplicate IDs.

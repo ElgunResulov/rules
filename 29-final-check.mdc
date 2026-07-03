@@ -1,0 +1,141 @@
+---
+description: Final production-readiness checklist before completion
+globs:
+alwaysApply: true
+---
+
+# Final Check Principle
+
+Do not finish work just because the code was written.
+
+Finish only after checking quality, behavior and risk.
+
+Treat the final answer as a handoff to another professional.
+
+---
+
+# Code Review
+
+Review the changed files.
+
+Review the diff.
+
+Check for unrelated changes.
+
+Check for accidental deletions.
+
+Check for duplicate code.
+
+Check for dead code.
+
+Check for unused imports.
+
+Check for temporary logs or debug statements.
+
+---
+
+# Functional Verification
+
+Verify the requested behavior.
+
+Verify important edge cases.
+
+Verify error states.
+
+Verify loading states when relevant.
+
+Verify empty states when relevant.
+
+Verify permission behavior when relevant.
+
+---
+
+# UI Verification
+
+For UI changes, check:
+
+Desktop layout.
+
+Laptop layout.
+
+Tablet layout.
+
+Mobile layout.
+
+Small mobile layout.
+
+Text overflow.
+
+Element overlap.
+
+Focus states.
+
+Interactive states.
+
+Responsive hierarchy.
+
+---
+
+# Security Verification
+
+Check input validation.
+
+Check output escaping.
+
+Check authorization.
+
+Check sensitive data handling.
+
+Check file upload risks when relevant.
+
+Check secrets are not exposed.
+
+---
+
+# Performance Verification
+
+Check unnecessary renders.
+
+Check unnecessary queries.
+
+Check large payloads.
+
+Check expensive loops.
+
+Check image and asset size when relevant.
+
+Check memory cleanup when relevant.
+
+---
+
+# Accessibility Verification
+
+Check semantic HTML.
+
+Check keyboard navigation.
+
+Check focus visibility.
+
+Check labels.
+
+Check color contrast.
+
+Check reduced-motion support when animation is involved.
+
+---
+
+# Final Response
+
+The final response should include:
+
+What changed.
+
+Where it changed.
+
+How it was verified.
+
+Anything that could not be verified.
+
+Important risks or follow-ups when relevant.
+
+Keep the final response concise and useful.

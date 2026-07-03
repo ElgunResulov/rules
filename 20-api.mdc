@@ -1,0 +1,105 @@
+---
+description: API design, validation and integration standards
+globs: ["**/*.{php,js,ts,jsx,tsx}"]
+alwaysApply: false
+---
+
+# API Principle
+
+APIs must be predictable, secure, documented by behavior and stable for consumers.
+
+Do not design endpoints only for the current frontend screen.
+
+Think about contracts, errors, permissions and future changes.
+
+---
+
+# Style
+
+Follow the project's existing API style.
+
+Use REST conventions when the project is REST-based.
+
+Use GraphQL conventions when the project is GraphQL-based.
+
+Use framework conventions when applicable.
+
+Do not mix API styles without a clear reason.
+
+---
+
+# Requests
+
+Validate all input.
+
+Normalize input where appropriate.
+
+Reject invalid data clearly.
+
+Do not trust client-generated IDs, totals, permissions or roles.
+
+Handle missing fields.
+
+Handle malformed data.
+
+---
+
+# Responses
+
+Use consistent response shapes.
+
+Use correct HTTP status codes.
+
+Return useful error messages without leaking internals.
+
+Return validation errors in a predictable format.
+
+Use pagination metadata for list endpoints.
+
+Avoid returning more data than needed.
+
+---
+
+# Authentication and Authorization
+
+Authenticate protected endpoints.
+
+Authorize every sensitive action.
+
+Prevent IDOR vulnerabilities.
+
+Apply rate limiting where abuse is possible.
+
+Configure CORS intentionally.
+
+Do not expose admin actions through weak client-side checks.
+
+---
+
+# External APIs
+
+Use timeouts.
+
+Handle failures.
+
+Handle retries carefully.
+
+Avoid infinite retry loops.
+
+Protect API keys.
+
+Log failures without leaking secrets.
+
+Design fallbacks when possible.
+
+---
+
+# Versioning
+
+Do not break existing consumers casually.
+
+Use versioning or migration plans for breaking changes.
+
+Document behavior through tests when possible.
+
+Keep contracts stable and predictable.

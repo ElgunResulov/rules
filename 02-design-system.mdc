@@ -1,0 +1,159 @@
+---
+description: Design system, visual language and UI consistency standards
+globs: ["**/*.{css,scss,html,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Design System Philosophy
+
+Every interface must feel intentional, consistent and professionally designed.
+
+Do not create random visual decisions.
+
+Do not create one-off colors, spacing, shadows or typography without a clear reason.
+
+The design system should make the product easier to use and easier to maintain.
+
+---
+
+# Tokens
+
+Use design tokens for:
+
+Colors.
+
+Spacing.
+
+Typography.
+
+Border radius.
+
+Borders.
+
+Shadows.
+
+Z-index.
+
+Breakpoints.
+
+Animation duration.
+
+Animation easing.
+
+Never scatter magic visual values across the codebase.
+
+If a token already exists, reuse it.
+
+If a token is missing, add it only when it clearly belongs to the system.
+
+---
+
+# Visual Consistency
+
+Buttons must share a consistent structure.
+
+Inputs must share a consistent structure.
+
+Cards must share a consistent structure.
+
+Tables must share a consistent structure.
+
+Modals must share a consistent structure.
+
+Badges, alerts and tags must share a consistent structure.
+
+Navigation elements must feel related to the same product.
+
+Do not mix visual styles from different design systems unless explicitly required.
+
+---
+
+# States
+
+Every interactive component should define relevant states:
+
+Default.
+
+Hover.
+
+Focus.
+
+Active.
+
+Disabled.
+
+Loading.
+
+Success.
+
+Warning.
+
+Error.
+
+Selected.
+
+Empty.
+
+States should be visible, accessible and consistent.
+
+---
+
+# Typography
+
+Typography must support hierarchy and readability.
+
+Use clear heading levels.
+
+Avoid oversized text inside dense interfaces.
+
+Avoid tiny text for important information.
+
+Line height should improve readability.
+
+Font weight should communicate hierarchy, not decoration.
+
+Do not use too many font sizes.
+
+Do not use too many font weights.
+
+---
+
+# Color
+
+Use color intentionally.
+
+Color should communicate brand, hierarchy, state or emphasis.
+
+Do not rely on color alone to communicate meaning.
+
+Maintain sufficient contrast.
+
+Avoid creating an interface dominated by one repetitive hue unless the brand requires it.
+
+Use neutral colors to support content, not bury it.
+
+---
+
+# Spacing
+
+Use whitespace to create hierarchy.
+
+Use consistent spacing between related elements.
+
+Use larger spacing between unrelated sections.
+
+Do not create cramped layouts.
+
+Do not create empty layouts with weak hierarchy.
+
+Spacing must feel systematic, not random.
+
+---
+
+# Quality Bar
+
+The UI should not look like a template.
+
+The UI should not look generated.
+
+The UI should feel polished, stable and ready for real users.

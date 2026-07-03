@@ -1,0 +1,109 @@
+---
+description: MySQL schema, query and data integrity standards
+globs: ["**/*.{sql,php,js,ts}"]
+alwaysApply: false
+---
+
+# MySQL Principle
+
+Database design must protect data integrity, performance and future maintainability.
+
+Do not treat the database as a temporary storage detail.
+
+Schema and queries are part of the product architecture.
+
+---
+
+# Queries
+
+Use prepared statements.
+
+Use parameter binding.
+
+Avoid raw user input in SQL.
+
+Avoid `SELECT *` in production queries.
+
+Select only the columns needed.
+
+Keep queries readable.
+
+Avoid deeply complex queries when a clearer approach is possible.
+
+---
+
+# Indexing
+
+Add indexes based on real access patterns.
+
+Index columns used for filtering.
+
+Index columns used for joins.
+
+Index columns used for sorting when appropriate.
+
+Avoid unnecessary indexes that slow writes.
+
+Check query plans for critical queries.
+
+---
+
+# Schema Design
+
+Use appropriate data types.
+
+Use constraints to protect integrity.
+
+Use foreign keys when appropriate.
+
+Use unique constraints for real uniqueness.
+
+Avoid storing multiple values in one column.
+
+Avoid ambiguous nullable fields.
+
+---
+
+# Migrations
+
+Migrations should be clear.
+
+Migrations should be reversible when possible.
+
+Avoid destructive changes without backup or migration strategy.
+
+For large tables, consider downtime, locks and batch changes.
+
+Do not rename or drop columns casually.
+
+---
+
+# Performance
+
+Paginate large result sets.
+
+Batch large operations.
+
+Avoid N+1 query patterns.
+
+Avoid expensive wildcard searches on large tables without a plan.
+
+Avoid unnecessary joins.
+
+Cache carefully when data freshness allows it.
+
+---
+
+# Security
+
+Protect sensitive data.
+
+Do not store passwords in plain text.
+
+Use hashing for passwords.
+
+Use encryption where appropriate.
+
+Restrict database permissions.
+
+Do not expose database errors directly to users.

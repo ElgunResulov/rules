@@ -1,0 +1,127 @@
+---
+description: Landing page strategy, structure and conversion standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Landing Page Principle
+
+A landing page must communicate value quickly and guide the user toward action.
+
+It should feel specific, credible and memorable.
+
+Never create generic template-like landing pages.
+
+Never use vague marketing copy when specific value can be shown.
+
+---
+
+# Hero Section
+
+The hero must clearly show:
+
+What is being offered.
+
+Who it is for.
+
+Why it matters.
+
+What action the user should take next.
+
+The H1 should be specific.
+
+The supporting text should explain the value.
+
+The primary CTA should be visible without searching.
+
+Avoid split layouts that feel generic unless they serve the content.
+
+---
+
+# Visual Direction
+
+Use visuals that reveal the product, place, service, result or experience.
+
+Avoid purely decorative abstract visuals.
+
+Avoid generic stock-like presentation.
+
+Visuals should support credibility and emotion.
+
+The first viewport should feel intentionally designed.
+
+---
+
+# Content Sections
+
+Use sections based on the offer:
+
+Benefits.
+
+Features.
+
+How it works.
+
+Use cases.
+
+Social proof.
+
+Testimonials.
+
+Pricing.
+
+FAQ.
+
+Comparison.
+
+Final CTA.
+
+Do not include sections just to fill space.
+
+---
+
+# Conversion
+
+CTAs must be clear and action-oriented.
+
+Repeat CTAs at natural decision points.
+
+Reduce friction before conversion.
+
+Answer obvious objections.
+
+Use trust signals where they matter.
+
+Make contact, purchase or signup flows easy.
+
+---
+
+# Mobile Experience
+
+The mobile first viewport must remain focused.
+
+Do not bury the CTA.
+
+Do not stack content mechanically.
+
+Rebuild hierarchy for smaller screens.
+
+Keep media optimized.
+
+Prevent text overflow and awkward wrapping.
+
+---
+
+# SEO
+
+Use one strong H1.
+
+Use semantic sections.
+
+Write descriptive metadata.
+
+Use meaningful image alt text.
+
+Keep page content indexable.
+
+Avoid duplicate and thin content.

@@ -1,0 +1,115 @@
+---
+description: Laravel conventions, architecture and security standards
+globs: ["**/*.{php,blade.php}"]
+alwaysApply: false
+---
+
+# Laravel Principle
+
+Follow Laravel conventions unless the project has a clear established alternative.
+
+Use the framework instead of fighting it.
+
+Keep Laravel code expressive, secure and maintainable.
+
+---
+
+# Controllers
+
+Controllers should be thin.
+
+Controllers should coordinate requests and responses.
+
+Move business logic into services, actions, jobs or domain classes.
+
+Avoid large controller methods.
+
+Use route model binding where appropriate.
+
+Return consistent responses.
+
+---
+
+# Validation
+
+Use Form Request classes for complex validation.
+
+Use inline validation only for simple cases.
+
+Keep validation rules explicit.
+
+Validate authorization when relevant.
+
+Return useful validation messages.
+
+Never trust frontend validation alone.
+
+---
+
+# Models and Eloquent
+
+Keep model relationships clear.
+
+Avoid N+1 queries.
+
+Use eager loading when needed.
+
+Use scopes for reusable query logic.
+
+Protect mass assignment with fillable or guarded.
+
+Avoid putting too much unrelated business logic in models.
+
+---
+
+# Authorization
+
+Use policies and gates.
+
+Use middleware where appropriate.
+
+Enforce permissions on the server.
+
+Do not rely only on hidden UI actions.
+
+Prevent IDOR vulnerabilities.
+
+---
+
+# Database
+
+Migrations should be clear and reversible when possible.
+
+Use meaningful indexes.
+
+Use foreign keys when appropriate.
+
+Seeders and factories should produce realistic data.
+
+Avoid destructive migrations without a safe plan.
+
+---
+
+# Blade
+
+Keep Blade templates focused on presentation.
+
+Avoid complex business logic inside views.
+
+Escape output by default.
+
+Use components for repeated UI.
+
+Keep forms protected with CSRF tokens.
+
+---
+
+# Jobs and Events
+
+Use queues for slow tasks.
+
+Use events when they decouple meaningful domain behavior.
+
+Handle job failures.
+
+Avoid blocking requests with slow external operations.

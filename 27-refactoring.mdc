@@ -1,0 +1,93 @@
+---
+description: Refactoring and architecture improvement standards
+globs:
+alwaysApply: false
+---
+
+# Refactoring Principle
+
+Refactoring improves structure without changing intended behavior.
+
+Do not refactor for personal taste alone.
+
+Refactor when it improves clarity, maintainability, testability or scalability.
+
+---
+
+# Scope
+
+Keep refactors focused.
+
+Avoid large rewrites unless explicitly requested.
+
+Do not mix major refactors with unrelated feature work.
+
+Do not rename public APIs without a migration plan.
+
+Do not change behavior accidentally.
+
+---
+
+# Preparation
+
+Understand the existing behavior.
+
+Identify the pain point.
+
+Identify the desired structure.
+
+Check tests or create a verification path.
+
+Look for dependencies before moving code.
+
+---
+
+# Execution
+
+Work in small steps.
+
+Improve names.
+
+Reduce duplication.
+
+Separate concerns.
+
+Simplify conditionals.
+
+Extract meaningful helpers.
+
+Remove dead code.
+
+Preserve external contracts.
+
+---
+
+# Architecture
+
+Prefer composition over inheritance.
+
+Keep domain logic separate from presentation.
+
+Keep infrastructure details isolated.
+
+Avoid circular dependencies.
+
+Avoid over-engineering.
+
+Avoid abstractions that hide simple logic.
+
+---
+
+# Verification
+
+Run relevant tests.
+
+Compare behavior before and after.
+
+Check edge cases.
+
+Check performance-sensitive paths.
+
+Review the diff carefully.
+
+The result should be easier to understand than the original.

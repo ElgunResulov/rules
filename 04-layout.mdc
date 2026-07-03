@@ -1,0 +1,101 @@
+---
+description: Layout, spacing and page structure standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Layout Principle
+
+Layout must support content, hierarchy and usability.
+
+Do not treat layout as decoration.
+
+Every grid, column, container and section should have a clear purpose.
+
+---
+
+# Structure
+
+Use semantic page structure.
+
+Use containers consistently.
+
+Use sections to separate major content areas.
+
+Use grids for two-dimensional layout.
+
+Use flexbox for one-dimensional alignment.
+
+Avoid absolute positioning for primary layout unless necessary.
+
+Avoid fragile layout hacks.
+
+---
+
+# Spacing
+
+Spacing should communicate relationship.
+
+Small spacing means strong relationship.
+
+Large spacing means separation.
+
+Use consistent vertical rhythm.
+
+Do not create random gaps.
+
+Do not create cramped sections.
+
+Do not overuse large empty space without hierarchy.
+
+---
+
+# Containers
+
+Set clear maximum widths for readable content.
+
+Do not stretch text lines too wide.
+
+Do not trap content inside unnecessary cards.
+
+Use full-width bands when they improve page flow.
+
+Use constrained inner wrappers for readable content.
+
+---
+
+# Grids
+
+Grid columns must adapt to content and viewport.
+
+Cards in a grid should maintain stable proportions.
+
+Avoid layouts that collapse awkwardly on tablet sizes.
+
+Use `minmax`, `auto-fit`, `auto-fill` and responsive constraints when appropriate.
+
+---
+
+# Fixed and Sticky Elements
+
+Fixed headers must not cover content.
+
+Sticky sidebars must not break on small screens.
+
+Floating actions must not hide important controls.
+
+Modals and drawers must work on small screens.
+
+---
+
+# Quality Check
+
+No accidental horizontal scroll.
+
+No overlapping content.
+
+No unstable layout shifts.
+
+No unreadable text columns.
+
+No broken spacing on mobile, tablet or desktop.

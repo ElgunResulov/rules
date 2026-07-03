@@ -1,0 +1,117 @@
+---
+description: User interface and user experience standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# UX Principle
+
+The interface exists to help users complete real tasks.
+
+Usability comes before decoration.
+
+Clarity comes before cleverness.
+
+Every screen should make the next useful action obvious.
+
+---
+
+# User Goals
+
+Before designing UI, understand:
+
+Who the user is.
+
+What the user wants to accomplish.
+
+What information the user needs first.
+
+What decision the user must make.
+
+What can go wrong.
+
+What success looks like.
+
+---
+
+# Visual Hierarchy
+
+Important content must be visually dominant.
+
+Secondary content must support, not compete.
+
+Actions must have clear priority.
+
+Primary, secondary and destructive actions must look different.
+
+Headings, spacing, contrast and grouping should guide the eye naturally.
+
+---
+
+# Interaction
+
+Interactive elements must look interactive.
+
+Clickable areas must be large enough.
+
+Hover and focus states must be clear.
+
+Disabled states must explain or imply why interaction is unavailable.
+
+Loading states must prevent confusion.
+
+Errors must help the user recover.
+
+Success states must confirm what happened.
+
+---
+
+# Content
+
+Use concise, useful interface text.
+
+Avoid vague labels.
+
+Avoid generic calls to action when a specific action is better.
+
+Use helpful empty states.
+
+Use human error messages.
+
+Do not use lorem ipsum unless explicitly requested.
+
+---
+
+# Layout Quality
+
+Avoid visual clutter.
+
+Avoid overlapping elements.
+
+Avoid text overflow.
+
+Avoid unpredictable layout shifts.
+
+Avoid hiding important information.
+
+Group related items together.
+
+Separate unrelated sections clearly.
+
+---
+
+# Product Quality
+
+Design for real usage, not only screenshots.
+
+Consider repeated workflows.
+
+Consider first-time users.
+
+Consider power users.
+
+Consider mobile users.
+
+Consider error recovery.
+
+The final experience should feel complete, not decorative.

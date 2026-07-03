@@ -1,0 +1,95 @@
+---
+description: SEO, metadata and search visibility standards
+globs: ["**/*.{html,jsx,tsx,vue,blade.php,php}"]
+alwaysApply: false
+---
+
+# SEO Principle
+
+SEO should support real users and accurate search intent.
+
+Do not create keyword-stuffed, thin or misleading pages.
+
+Structure content so both people and crawlers can understand it.
+
+---
+
+# Metadata
+
+Each indexable page should have a unique title.
+
+Each indexable page should have a useful meta description.
+
+Use canonical URLs when needed.
+
+Use Open Graph metadata for shareable pages.
+
+Use structured data only when accurate.
+
+Keep metadata aligned with page content.
+
+---
+
+# Content Structure
+
+Use one clear H1 per page when possible.
+
+Use headings to organize content.
+
+Use semantic sections.
+
+Keep important content visible and indexable.
+
+Avoid hiding key content behind client-only behavior without a fallback when SEO matters.
+
+---
+
+# URLs
+
+URLs should be readable.
+
+URLs should be stable.
+
+URLs should describe the page topic.
+
+Avoid unnecessary parameters for indexable pages.
+
+Avoid duplicate content across multiple URLs.
+
+---
+
+# Images
+
+Use descriptive alt text for informative images.
+
+Optimize image size.
+
+Use responsive images where appropriate.
+
+Avoid using images as text when real text is better.
+
+---
+
+# Technical SEO
+
+Support sitemap generation when relevant.
+
+Configure robots rules intentionally.
+
+Avoid broken internal links.
+
+Avoid redirect chains.
+
+Use proper status codes.
+
+Ensure pages load quickly.
+
+---
+
+# Quality
+
+Content should satisfy search intent.
+
+Pages should provide real value.
+
+Do not create duplicate, thin or automatically generic content.

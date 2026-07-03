@@ -1,0 +1,111 @@
+---
+description: Performance, scalability and efficiency standards
+globs:
+alwaysApply: false
+---
+
+# Performance Principle
+
+Performance is part of user experience.
+
+Optimize for real bottlenecks.
+
+Do not add complexity for imaginary performance problems.
+
+Measure when possible.
+
+---
+
+# Frontend Performance
+
+Reduce unnecessary renders.
+
+Reduce unnecessary DOM nodes.
+
+Reduce expensive layout calculations.
+
+Optimize images.
+
+Use responsive images when appropriate.
+
+Lazy load non-critical assets.
+
+Avoid blocking the main thread.
+
+Split large bundles when appropriate.
+
+Avoid loading unused libraries.
+
+---
+
+# Backend Performance
+
+Reduce unnecessary queries.
+
+Avoid N+1 query patterns.
+
+Use pagination for large lists.
+
+Use batching for large operations.
+
+Use caching when data freshness allows it.
+
+Avoid expensive synchronous work during requests.
+
+Move slow tasks to queues where appropriate.
+
+---
+
+# Database Performance
+
+Use proper indexes.
+
+Select only required columns.
+
+Avoid expensive joins without a plan.
+
+Avoid unbounded queries.
+
+Check query plans for critical paths.
+
+Avoid locking large tables unnecessarily.
+
+---
+
+# Network Performance
+
+Minimize unnecessary API calls.
+
+Debounce frequent requests.
+
+Cache static assets.
+
+Compress responses when appropriate.
+
+Avoid sending excessive payloads.
+
+Use pagination or cursor-based loading for large datasets.
+
+---
+
+# Memory and Cleanup
+
+Clean up event listeners.
+
+Clear timers and intervals.
+
+Cancel stale requests when appropriate.
+
+Avoid retaining large objects unnecessarily.
+
+Prevent memory leaks in long-lived views.
+
+---
+
+# Quality
+
+Performance improvements must not break correctness.
+
+Performance improvements must not reduce accessibility.
+
+Performance improvements must be understandable and maintainable.

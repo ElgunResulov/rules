@@ -1,0 +1,111 @@
+---
+description: Dashboard, admin panel and operational interface standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Dashboard Principle
+
+Dashboards are tools for scanning, comparing and acting.
+
+They must be calm, efficient and information-dense.
+
+Do not design dashboards like marketing pages.
+
+Do not over-decorate operational interfaces.
+
+---
+
+# Information Architecture
+
+Important metrics must be visible first.
+
+Group related data together.
+
+Separate overview, detail and action areas clearly.
+
+Avoid mixing unrelated workflows on the same screen.
+
+Use clear page titles and section labels.
+
+---
+
+# Metrics
+
+KPI cards should be concise.
+
+Each KPI should have a clear label.
+
+Each KPI should show useful context when available.
+
+Use comparison, trend or time range only when meaningful.
+
+Do not show decorative numbers without purpose.
+
+---
+
+# Tables
+
+Tables should support real work.
+
+Add search when users need to find records.
+
+Add filters when users need to narrow records.
+
+Add sorting when order matters.
+
+Add pagination for large datasets.
+
+Use clear empty states.
+
+Use loading states.
+
+Keep row actions predictable.
+
+---
+
+# Actions
+
+Primary actions should be easy to find.
+
+Dangerous actions require confirmation.
+
+Bulk actions must clearly show scope.
+
+Destructive actions must communicate consequences.
+
+Permissions must be enforced on the server.
+
+---
+
+# Data States
+
+Dashboard data must handle:
+
+Loading.
+
+Empty.
+
+Error.
+
+Partial data.
+
+Stale data.
+
+Refresh.
+
+Last updated time when relevant.
+
+---
+
+# Visual Style
+
+Use restrained styling.
+
+Use charts only when they improve understanding.
+
+Avoid noisy backgrounds.
+
+Avoid oversized hero-style typography.
+
+Prioritize readability, comparison and repeated use.

@@ -1,0 +1,115 @@
+---
+description: JavaScript quality, safety and maintainability standards
+globs: ["**/*.{js,jsx,ts,tsx}"]
+alwaysApply: false
+---
+
+# JavaScript Principle
+
+JavaScript should be clear, predictable and safe.
+
+Avoid clever code that is difficult to debug.
+
+Prefer explicit behavior over hidden magic.
+
+---
+
+# Variables
+
+Use `const` by default.
+
+Use `let` only when reassignment is required.
+
+Avoid `var`.
+
+Use descriptive names.
+
+Avoid vague names like `data`, `item`, `temp` or `value` unless the scope makes them obvious.
+
+---
+
+# Functions
+
+Functions should do one clear thing.
+
+Function names should describe behavior.
+
+Avoid large functions with mixed responsibilities.
+
+Avoid hidden side effects.
+
+Return predictable values.
+
+Handle invalid input when relevant.
+
+---
+
+# Async Code
+
+Handle errors in asynchronous operations.
+
+Use `try/catch` where appropriate.
+
+Avoid unhandled promise rejections.
+
+Use timeouts for external requests when possible.
+
+Show useful failure states in UI.
+
+Do not silently swallow errors.
+
+---
+
+# DOM
+
+Guard DOM access when elements may not exist.
+
+Avoid excessive DOM queries.
+
+Avoid unnecessary DOM nodes.
+
+Use event delegation when appropriate.
+
+Clean up event listeners when they are no longer needed.
+
+---
+
+# Data
+
+Validate external data.
+
+Do not trust API responses blindly.
+
+Avoid mutating shared data unexpectedly.
+
+Use named constants for meaningful magic values.
+
+Keep transformations readable.
+
+---
+
+# Performance
+
+Avoid expensive loops on large data.
+
+Avoid blocking the main thread.
+
+Debounce or throttle frequent events when needed.
+
+Prevent memory leaks.
+
+Avoid unnecessary re-renders in UI frameworks.
+
+---
+
+# Security
+
+Never inject unsanitized HTML.
+
+Avoid `eval`.
+
+Avoid unsafe dynamic code execution.
+
+Escape or sanitize user-generated content.
+
+Protect tokens and sensitive data.

@@ -1,0 +1,99 @@
+---
+description: GSAP animation standards
+globs: ["**/*.{js,ts,jsx,tsx,vue}"]
+alwaysApply: false
+---
+
+# GSAP Principle
+
+Use GSAP only when it provides clear value over CSS transitions or native browser APIs.
+
+GSAP should improve the experience, not add unnecessary complexity.
+
+---
+
+# When To Use GSAP
+
+Use GSAP for:
+
+Complex timelines.
+
+Scroll-based storytelling.
+
+Coordinated animation sequences.
+
+Precise control over motion.
+
+Advanced easing.
+
+Avoid GSAP for simple hover states, basic fades or minor transitions that CSS can handle cleanly.
+
+---
+
+# Timeline Quality
+
+Timelines must be readable.
+
+Name important timeline references clearly.
+
+Group related animations.
+
+Avoid deeply tangled timeline logic.
+
+Use constants for repeated durations and easing.
+
+Do not scatter magic timing values.
+
+---
+
+# Selectors and Refs
+
+Use stable selectors.
+
+Prefer component refs in React and Vue.
+
+Avoid fragile global selectors.
+
+Avoid targeting elements that may not exist.
+
+Guard animation setup when elements are conditional.
+
+---
+
+# Lifecycle
+
+Clean up animations on unmount.
+
+Kill ScrollTrigger instances when no longer needed.
+
+Refresh ScrollTrigger after layout changes when necessary.
+
+Avoid creating duplicate animations on repeated renders.
+
+Prevent memory leaks.
+
+---
+
+# Accessibility
+
+Respect reduced-motion preferences.
+
+Provide simpler motion or no motion when appropriate.
+
+Never hide important content behind motion that may not run.
+
+Keep keyboard navigation functional during animated states.
+
+---
+
+# Performance
+
+Prefer transform and opacity.
+
+Avoid animating layout-heavy properties.
+
+Avoid excessive scroll triggers.
+
+Avoid heavy animation on many elements at once.
+
+Test smoothness on realistic devices.

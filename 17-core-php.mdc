@@ -1,0 +1,117 @@
+---
+description: Core PHP architecture, security and quality standards
+globs: ["**/*.php"]
+alwaysApply: false
+---
+
+# Core PHP Principle
+
+Core PHP code must be secure, organized and maintainable.
+
+Do not write quick scripts when production application code is required.
+
+Separate responsibilities even without a framework.
+
+---
+
+# Code Style
+
+Use modern PHP syntax.
+
+Use strict typing when the project supports it.
+
+Use type hints where practical.
+
+Use return types where practical.
+
+Keep functions focused.
+
+Avoid large mixed-responsibility files.
+
+Follow existing project conventions.
+
+---
+
+# Structure
+
+Separate:
+
+Routing.
+
+Request handling.
+
+Validation.
+
+Business logic.
+
+Database access.
+
+Rendering.
+
+Configuration.
+
+Do not mix HTML, SQL and business logic unnecessarily.
+
+---
+
+# Input and Output
+
+Never trust user input.
+
+Validate all request data.
+
+Escape output before rendering HTML.
+
+Use prepared statements for database queries.
+
+Do not concatenate raw user input into SQL.
+
+Do not expose internal errors to users.
+
+---
+
+# Sessions and Cookies
+
+Use secure session settings.
+
+Regenerate session IDs after login.
+
+Use HttpOnly cookies for sensitive cookies.
+
+Use Secure cookies when HTTPS is used.
+
+Use SameSite where appropriate.
+
+Protect against session fixation.
+
+---
+
+# File Handling
+
+Validate uploads.
+
+Check file size.
+
+Check MIME type carefully.
+
+Store uploads outside executable paths when possible.
+
+Generate safe filenames.
+
+Prevent path traversal.
+
+---
+
+# Maintainability
+
+Avoid duplicated helper logic.
+
+Avoid hidden globals.
+
+Avoid hardcoded configuration.
+
+Use environment configuration for secrets.
+
+Keep errors logged securely.
+
+Keep user-facing messages safe and clear.

@@ -1,0 +1,107 @@
+---
+description: Code style, readability and maintainability standards
+globs:
+alwaysApply: true
+---
+
+# Code Style Principle
+
+Code is read more often than it is written.
+
+Write code that another professional can understand, review and safely modify.
+
+Match the style of the existing project.
+
+---
+
+# Readability
+
+Use clear names.
+
+Keep functions focused.
+
+Keep files organized.
+
+Prefer explicit logic.
+
+Avoid clever tricks.
+
+Avoid deeply nested conditions.
+
+Return early when it improves clarity.
+
+Group related logic together.
+
+---
+
+# Formatting
+
+Use the project's formatter when available.
+
+Keep indentation consistent.
+
+Keep imports organized.
+
+Remove unused imports.
+
+Remove trailing debug code.
+
+Avoid unrelated formatting churn.
+
+---
+
+# Comments
+
+Do not comment obvious code.
+
+Use comments to explain why, not what.
+
+Add comments for non-obvious business rules.
+
+Add comments for unusual technical constraints.
+
+Remove outdated comments.
+
+---
+
+# Duplication
+
+Avoid duplicated logic.
+
+Extract helpers when duplication is meaningful.
+
+Do not abstract too early.
+
+Do not create generic utilities for one-off logic.
+
+Prefer small, clear abstractions.
+
+---
+
+# Files
+
+Do not create unnecessarily large files.
+
+Do not create unnecessary folders.
+
+Do not duplicate files with similar names.
+
+Place code where the project structure expects it.
+
+Keep public APIs stable unless change is requested.
+
+---
+
+# Production Quality
+
+Remove dead code.
+
+Remove temporary logs.
+
+Remove unused variables.
+
+Handle errors intentionally.
+
+Keep code testable.
+
+Keep code secure.

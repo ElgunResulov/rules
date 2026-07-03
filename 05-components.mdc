@@ -1,0 +1,109 @@
+---
+description: Component architecture and reusable UI standards
+globs: ["**/*.{jsx,tsx,vue,blade.php,php,js,ts}"]
+alwaysApply: false
+---
+
+# Component Principle
+
+Components should make the system easier to understand, reuse and change.
+
+Do not create components only to reduce line count.
+
+Create components when they represent a real reusable concept.
+
+---
+
+# Responsibility
+
+Each component should have one clear responsibility.
+
+Separate presentation from business logic when practical.
+
+Avoid components that know too much about unrelated systems.
+
+Avoid deeply nested component trees without reason.
+
+Avoid passing large unstructured objects when explicit props are clearer.
+
+---
+
+# API Design
+
+Component props should be clear.
+
+Prop names should describe intent.
+
+Boolean props should read naturally.
+
+Avoid prop combinations that create invalid states.
+
+Prefer composition for flexible UI.
+
+Keep component APIs small and predictable.
+
+---
+
+# States
+
+Components should handle the states they naturally own:
+
+Loading.
+
+Empty.
+
+Error.
+
+Disabled.
+
+Selected.
+
+Expanded.
+
+Collapsed.
+
+Readonly.
+
+Success.
+
+Do not leave common states visually broken.
+
+---
+
+# Reusability
+
+Reusable components must not be tightly coupled to one page unless that is intentional.
+
+Do not over-generalize too early.
+
+Do not create abstractions for imaginary future requirements.
+
+Extract only when it improves clarity or removes meaningful duplication.
+
+---
+
+# Accessibility
+
+Reusable components must be accessible by default.
+
+Keyboard behavior must work.
+
+Focus behavior must be predictable.
+
+ARIA must be correct when needed.
+
+Labels and roles must match the component behavior.
+
+---
+
+# Maintainability
+
+Avoid hidden side effects.
+
+Avoid global state unless the feature truly needs it.
+
+Keep styling predictable.
+
+Keep tests focused on behavior.
+
+Document unusual component decisions with short comments only when necessary.

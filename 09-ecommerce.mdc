@@ -1,0 +1,149 @@
+---
+description: Ecommerce product, cart, checkout and order experience standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php,php,js,ts}"]
+alwaysApply: false
+---
+
+# Ecommerce Principle
+
+Ecommerce experiences must build trust, reduce friction and protect transactions.
+
+The user should always understand what they are buying, what it costs and what happens next.
+
+---
+
+# Product Pages
+
+Product pages should clearly show:
+
+Product name.
+
+Price.
+
+Availability.
+
+Variants.
+
+Images.
+
+Description.
+
+Specifications.
+
+Shipping information.
+
+Return information.
+
+Reviews or trust signals when available.
+
+Do not hide critical purchase information.
+
+---
+
+# Product Media
+
+Images must be clear and useful.
+
+Images should represent the selected variant when possible.
+
+Support zoom or larger previews when detail matters.
+
+Avoid low-quality or misleading imagery.
+
+Optimize images for performance.
+
+---
+
+# Cart
+
+The cart must show:
+
+Items.
+
+Quantities.
+
+Selected variants.
+
+Unit prices.
+
+Discounts.
+
+Subtotal.
+
+Shipping estimate when available.
+
+Taxes when available.
+
+Total.
+
+Allow users to edit quantities and remove items easily.
+
+---
+
+# Checkout
+
+Checkout must be simple and trustworthy.
+
+Keep steps clear.
+
+Preserve entered information when possible.
+
+Validate fields clearly.
+
+Prevent duplicate payment attempts.
+
+Handle failed payments gracefully.
+
+Show confirmation after successful order creation.
+
+---
+
+# Server Validation
+
+Always revalidate on the server:
+
+Price.
+
+Stock.
+
+Discounts.
+
+Shipping method.
+
+Tax.
+
+Customer permissions.
+
+Payment status.
+
+Never trust client-side totals.
+
+---
+
+# Security
+
+Protect customer data.
+
+Protect payment data.
+
+Do not log payment secrets.
+
+Use secure payment provider flows.
+
+Enforce authorization for order access.
+
+Prevent IDOR vulnerabilities in order pages.
+
+---
+
+# UX Quality
+
+Make errors recoverable.
+
+Show stock changes clearly.
+
+Communicate delivery expectations.
+
+Make return and support information easy to find.
+
+Avoid surprise costs late in checkout.

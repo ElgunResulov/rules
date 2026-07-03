@@ -1,0 +1,123 @@
+---
+description: React architecture, state and component standards
+globs: ["**/*.{jsx,tsx}"]
+alwaysApply: false
+---
+
+# React Principle
+
+React code should be component-driven, predictable and easy to reason about.
+
+Avoid turning components into large procedural scripts.
+
+Keep UI, state and side effects organized.
+
+---
+
+# Components
+
+Components should have one clear responsibility.
+
+Keep components small enough to understand.
+
+Extract components when it improves clarity.
+
+Avoid over-extracting tiny components without value.
+
+Use composition for flexible layouts.
+
+Do not mix unrelated concerns in one component.
+
+---
+
+# Props
+
+Props should be explicit.
+
+Use descriptive prop names.
+
+Avoid passing large unstructured objects unless the component truly needs them.
+
+Avoid boolean prop combinations that create confusing states.
+
+Prefer children and composition for flexible content.
+
+---
+
+# State
+
+Keep state as local as possible.
+
+Lift state only when multiple components need it.
+
+Do not store derived state unless necessary.
+
+Avoid duplicating source of truth.
+
+Use reducers for complex state transitions.
+
+Use context carefully and avoid unnecessary global state.
+
+---
+
+# Effects
+
+Use `useEffect` for side effects only.
+
+Do not use effects for simple data derivation.
+
+Clean up subscriptions, timers and event listeners.
+
+Avoid infinite effect loops.
+
+Keep dependencies correct.
+
+---
+
+# Rendering
+
+Use stable keys for lists.
+
+Avoid unnecessary re-renders.
+
+Memoize only when there is a real performance reason.
+
+Do not prematurely optimize simple components.
+
+Handle conditional rendering clearly.
+
+---
+
+# UX States
+
+React components should handle:
+
+Loading.
+
+Empty.
+
+Error.
+
+Success.
+
+Disabled.
+
+Unauthorized.
+
+Not found.
+
+Do not leave async UI in broken or confusing states.
+
+---
+
+# Accessibility
+
+Use semantic HTML in JSX.
+
+Keep keyboard behavior working.
+
+Manage focus in dialogs and dynamic UI.
+
+Use ARIA only when needed and correctly.
+
+Ensure form controls have labels.

@@ -1,0 +1,117 @@
+---
+description: Testing, verification and quality assurance standards
+globs:
+alwaysApply: false
+---
+
+# Testing Principle
+
+Tests should protect behavior, not implementation details.
+
+Testing should increase confidence that the product works for real users.
+
+Do not write meaningless tests only to increase coverage.
+
+---
+
+# When To Test
+
+Add or update tests for:
+
+Business logic.
+
+Bug fixes.
+
+Critical user flows.
+
+Permission rules.
+
+Payment or checkout behavior.
+
+Data transformations.
+
+Shared utilities.
+
+Complex components.
+
+Regression-prone areas.
+
+---
+
+# Unit Tests
+
+Unit tests should cover focused logic.
+
+Test edge cases.
+
+Test invalid input.
+
+Test boundary conditions.
+
+Test expected failures.
+
+Keep tests readable.
+
+Use descriptive test names.
+
+---
+
+# Integration Tests
+
+Integration tests should verify important system interactions.
+
+Test API request and response behavior.
+
+Test database interactions when relevant.
+
+Test authentication and authorization flows.
+
+Test error handling.
+
+Avoid excessive mocking when real integration behavior matters.
+
+---
+
+# UI Tests
+
+Test user-visible behavior.
+
+Test loading states.
+
+Test empty states.
+
+Test error states.
+
+Test form validation.
+
+Test keyboard interaction when relevant.
+
+Do not test fragile implementation details.
+
+---
+
+# Test Quality
+
+Tests should be deterministic.
+
+Tests should be isolated.
+
+Tests should clean up after themselves.
+
+Mocks should be realistic.
+
+Avoid brittle selectors.
+
+Avoid duplicating implementation logic inside tests.
+
+---
+
+# Verification
+
+Run relevant tests before finishing.
+
+If tests cannot be run, state why.
+
+If only manual verification was done, describe what was checked.
+
+Do not claim full confidence without verification.

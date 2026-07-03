@@ -1,0 +1,99 @@
+---
+description: Responsive design and multi-device experience standards
+globs: ["**/*.{html,css,scss,jsx,tsx,vue,blade.php}"]
+alwaysApply: false
+---
+
+# Responsive Principle
+
+Responsive design is not only stacking elements.
+
+Each viewport should have a deliberate layout, readable hierarchy and usable controls.
+
+The product must work well on desktop, laptop, tablet, mobile and small mobile.
+
+---
+
+# Mobile First
+
+Start with the smallest practical layout when appropriate.
+
+Prioritize essential content and actions.
+
+Avoid forcing desktop patterns onto mobile.
+
+Use progressive enhancement for larger screens.
+
+---
+
+# Breakpoints
+
+Use consistent project breakpoints.
+
+Do not create random breakpoints for isolated fixes unless necessary.
+
+Choose breakpoints based on layout needs, not device names only.
+
+Check intermediate widths, not only common presets.
+
+---
+
+# Layout Adaptation
+
+Rework hierarchy for small screens.
+
+Move secondary content below primary content.
+
+Simplify dense controls.
+
+Use drawers, tabs or accordions only when they improve usability.
+
+Avoid hiding essential features.
+
+Avoid awkward tablet layouts.
+
+---
+
+# Content Behavior
+
+Prevent text overflow.
+
+Prevent horizontal scrolling except deliberate data-table cases.
+
+Ensure images and media scale correctly.
+
+Use `max-width`, `min-width`, `clamp`, `aspect-ratio` and responsive grid tracks.
+
+Keep buttons and inputs usable on touch screens.
+
+---
+
+# Touch Experience
+
+Touch targets should be at least 44 by 44 pixels.
+
+Controls should have enough spacing.
+
+Important actions should be easy to reach.
+
+Hover-only interactions must have touch alternatives.
+
+---
+
+# Verification
+
+Check:
+
+Small mobile.
+
+Mobile.
+
+Tablet.
+
+Laptop.
+
+Desktop.
+
+Wide desktop when relevant.
+
+No layout should feel like an afterthought.

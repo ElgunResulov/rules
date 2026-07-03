@@ -1,0 +1,131 @@
+---
+description: Security requirements for all production code
+globs:
+alwaysApply: true
+---
+
+# Security Principle
+
+Security is not optional.
+
+Every feature must be designed with abuse, data exposure and unauthorized access in mind.
+
+Never rely on the frontend as a security boundary.
+
+---
+
+# Secrets
+
+Never hardcode secrets.
+
+Never commit API keys.
+
+Never commit passwords.
+
+Never commit private tokens.
+
+Use environment variables or secure secret management.
+
+Do not expose secrets in logs, errors or client bundles.
+
+---
+
+# Input Validation
+
+Treat all input as untrusted.
+
+Validate request data.
+
+Validate query parameters.
+
+Validate route parameters.
+
+Validate uploaded files.
+
+Validate external API data.
+
+Validate database-derived data before using it in sensitive contexts.
+
+---
+
+# Output Safety
+
+Escape HTML output.
+
+Sanitize user-generated content when rich content is allowed.
+
+Avoid unsafe HTML injection.
+
+Avoid `eval` and unsafe dynamic execution.
+
+Set safe content types.
+
+Prevent XSS.
+
+---
+
+# Authentication
+
+Use secure authentication flows.
+
+Hash passwords with strong algorithms.
+
+Never store plain-text passwords.
+
+Protect password reset flows.
+
+Regenerate sessions after login.
+
+Use secure cookies.
+
+Implement logout correctly.
+
+---
+
+# Authorization
+
+Check permissions on the server.
+
+Check ownership of resources.
+
+Prevent insecure direct object references.
+
+Do not expose admin functionality to unauthorized users.
+
+Do not assume hidden UI means protected functionality.
+
+---
+
+# Common Attacks
+
+Prevent SQL injection.
+
+Prevent XSS.
+
+Prevent CSRF when applicable.
+
+Prevent SSRF when fetching remote URLs.
+
+Prevent path traversal.
+
+Prevent file upload abuse.
+
+Prevent open redirects.
+
+Prevent brute force where relevant.
+
+---
+
+# Logging
+
+Log security-relevant events.
+
+Do not log passwords.
+
+Do not log tokens.
+
+Do not log payment data.
+
+Do not log sensitive personal data unless required and protected.
+
+Keep errors useful internally and safe externally.

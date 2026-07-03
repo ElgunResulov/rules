@@ -1,0 +1,121 @@
+---
+description: Form design, validation and data entry standards
+globs: ["**/*.{html,jsx,tsx,vue,blade.php,php,js,ts}"]
+alwaysApply: false
+---
+
+# Form Principle
+
+Forms should be easy to understand, complete and recover from.
+
+Do not make users guess what is required.
+
+Do not make validation feel surprising.
+
+Do not lose user input unnecessarily.
+
+---
+
+# Structure
+
+Every input must have a clear label.
+
+Group related fields together.
+
+Use fieldsets and legends where they improve meaning.
+
+Place helper text near the relevant field.
+
+Keep form layout scannable.
+
+Avoid excessive multi-column forms on small screens.
+
+---
+
+# Validation
+
+Validate on the client when it improves user experience.
+
+Validate on the server for correctness and security.
+
+Never rely only on frontend validation.
+
+Error messages must be specific.
+
+Error messages must explain how to fix the problem.
+
+Show errors close to the field.
+
+Preserve entered values after validation failure when safe.
+
+---
+
+# States
+
+Forms must handle:
+
+Default state.
+
+Focus state.
+
+Required state.
+
+Optional state.
+
+Disabled state.
+
+Readonly state.
+
+Loading state.
+
+Error state.
+
+Success state.
+
+Empty state when relevant.
+
+---
+
+# Submission
+
+Prevent duplicate submissions.
+
+Disable or lock submit actions while processing when appropriate.
+
+Show progress for slow actions.
+
+Handle network failure.
+
+Handle server validation errors.
+
+Show success feedback.
+
+Redirect only when it supports the workflow.
+
+---
+
+# Security
+
+Do not log sensitive form data.
+
+Do not expose hidden privileged fields.
+
+Validate uploaded files by type, size and destination.
+
+Protect against CSRF when applicable.
+
+Escape output when redisplaying submitted values.
+
+---
+
+# Accessibility
+
+Inputs must be reachable by keyboard.
+
+Labels must be programmatically connected.
+
+Errors must be available to assistive technology.
+
+Focus should move logically after errors or successful submission.
+
+Required fields must be communicated accessibly.
